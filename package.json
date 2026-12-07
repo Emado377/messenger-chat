@@ -1,0 +1,16 @@
+{
+  "name": "messenger-chat",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/api",
+    "apps/web"
+  ],
+  "scripts": {
+    "dev:api": "npm run dev --workspace=apps/api",
+    "dev:web": "npm run dev --workspace=apps/web",
+    "migrate": "npm run migrate --workspace=apps/api",
+    "seed": "npm run seed --workspace=apps/api",
+    "build": "npm run build --workspace=apps/api && npm run build --workspace=apps/web"
+  }
+}
